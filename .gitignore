@@ -1,0 +1,12 @@
+# 个人数据,不入库
+config.json
+history.tsv
+error.log
+
+# 构建产物
+build_tmp/
+dist/
+__pycache__/
+*.pyc
+*.spec
+*.exe
