@@ -1,12 +1,11 @@
-# 个人数据,不入库
+__pycache__/
+*.pyc
+build/
+dist/
+userdata/
+installer/vendor/
+# 个人数据
 config.json
 history.tsv
 error.log
-
-# 构建产物
-build_tmp/
-dist/
-__pycache__/
-*.pyc
-*.spec
 *.exe

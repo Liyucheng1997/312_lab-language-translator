@@ -1,0 +1,1637 @@
+我	io
+你	tu
+他	lui
+她	lei
+它	esso
+我们	noi
+你们	voi
+他们	loro
+她们	loro
+您	Lei
+咱们	noi
+大家	tutti
+自己	se stesso
+别人	gli altri
+人家	gli altri
+谁	chi
+什么	che cosa
+啥	che cosa
+哪里	dove
+哪儿	dove
+在哪	dove
+怎么	come
+怎样	come
+怎么样	com'è
+为什么	perché
+为啥	perché
+多少	quanto
+几个	quanti
+几点	a che ora
+什么时候	quando
+哪个	quale
+哪些	quali
+怎么办	che fare
+这	questo
+那	quello
+这个	questo
+那个	quello
+这些	questi
+那些	quelli
+这里	qui
+这儿	qui
+那里	lì
+那儿	lì
+这样	così
+那样	così
+这么	così
+那么	allora
+这种	questo tipo di
+那种	quel tipo di
+这次	questa volta
+上次	l'ultima volta
+下次	la prossima volta
+每次	ogni volta
+每个	ogni
+每天	ogni giorno
+其他	altri
+别的	altro
+另外	inoltre
+某个	un certo
+的	di
+了	ormai
+是	essere
+不是	non è
+有	avere
+没有	non avere
+没	non
+不	non
+在	a, in
+和	e
+跟	con
+与	e
+或	o
+或者	oppure
+还是	o, oppure
+但	ma
+但是	ma
+不过	però
+可是	ma
+然而	tuttavia
+而且	e inoltre
+因为	perché
+所以	quindi
+因此	perciò
+由于	a causa di
+如果	se
+要是	se
+虽然	anche se
+即使	anche se
+只要	purché
+只有	solo
+除了	tranne
+除非	a meno che
+为了	per
+关于	riguardo a
+对于	per
+根据	in base a
+通过	attraverso
+从	da
+到	fino a
+向	verso
+往	verso
+给	dare
+把	prendere
+被	da
+比	più di
+像	come
+以	con
+而	e, ma
+则	allora
+并	e
+并且	e inoltre
+以及	nonché
+不管	non importa
+无论	qualunque
+甚至	persino
+否则	altrimenti
+不然	altrimenti
+于是	così
+然后	poi
+接着	poi
+首先	prima di tutto
+其次	in secondo luogo
+最后	alla fine
+最终	infine
+总之	insomma
+其实	in realtà
+事实上	in effetti
+例如	per esempio
+比如	per esempio
+尤其	soprattutto
+特别	particolarmente
+至少	almeno
+至于	quanto a
+反正	tanto, comunque
+毕竟	dopotutto
+居然	addirittura
+竟然	addirittura
+果然	infatti
+难道	forse che
+究竟	insomma
+到底	insomma
+很	molto
+非常	molto
+太	troppo
+最	il più
+更	più
+更加	ancora di più
+比较	piuttosto
+挺	piuttosto
+特别是	specialmente
+真	davvero
+真的	davvero
+确实	davvero
+极其	estremamente
+十分	molto
+相当	piuttosto
+几乎	quasi
+差不多	quasi
+大概	circa
+大约	circa
+左右	circa
+可能	forse
+也许	forse
+或许	forse
+应该	dovere
+一定	sicuramente
+必须	dovere
+肯定	di sicuro
+当然	certo
+不一定	non è detto
+也	anche
+都	tutti
+就	subito
+才	solo allora
+还	ancora
+又	di nuovo
+再	di nuovo
+已经	già
+曾经	una volta
+正在	stare facendo
+刚	appena
+刚刚	appena
+刚才	poco fa
+马上	subito
+立刻	subito
+赶紧	subito
+快	veloce
+慢	lento
+一直	sempre
+总是	sempre
+经常	spesso
+常常	spesso
+有时	a volte
+有时候	a volte
+偶尔	ogni tanto
+从来	mai
+从不	mai
+永远	per sempre
+突然	all'improvviso
+忽然	all'improvviso
+终于	finalmente
+渐渐	pian piano
+慢慢	piano piano
+一起	insieme
+一共	in totale
+只	solo
+只是	solo
+仅	soltanto
+仅仅	soltanto
+不仅	non solo
+越来越	sempre più
+不太	non molto
+有点	un po'
+有点儿	un po'
+一点	un po'
+一些	alcuni
+一下	un attimo
+一会儿	un momento
+一样	uguale
+同样	allo stesso modo
+互相	a vicenda
+重新	di nuovo
+直接	direttamente
+顺便	già che ci siamo
+故意	apposta
+尽量	il più possibile
+随便	come vuoi
+本来	in origine
+原来	ah, ecco
+仍然	ancora
+依然	ancora
+暂时	per ora
+目前	al momento
+随时	in qualsiasi momento
+到处	dappertutto
+好	buono, bene
+坏	cattivo
+大	grande
+小	piccolo
+多	molto
+少	poco
+长	lungo
+短	corto
+高	alto
+低	basso
+矮	basso
+新	nuovo
+旧	vecchio
+老	vecchio
+年轻	giovane
+早	presto
+晚	tardi
+远	lontano
+近	vicino
+热	caldo
+冷	freddo
+暖和	tiepido
+凉快	fresco
+轻	leggero
+重	pesante
+胖	grasso
+瘦	magro
+宽	largo
+窄	stretto
+厚	spesso
+薄	sottile
+深	profondo
+浅	poco profondo
+硬	duro
+软	morbido
+干净	pulito
+脏	sporco
+亮	luminoso
+暗	buio
+空	vuoto
+满	pieno
+贵	caro
+便宜	economico
+免费	gratis
+简单	semplice
+容易	facile
+难	difficile
+困难	la difficoltà
+复杂	complicato
+方便	comodo
+麻烦	il fastidio
+重要	importante
+有用	utile
+没用	inutile
+有趣	interessante
+有意思	interessante
+无聊	noioso
+漂亮	bello
+好看	bello
+美丽	bello
+美	bello
+帅	bello
+丑	brutto
+可爱	carino
+聪明	intelligente
+笨	stupido
+傻	sciocco
+强	forte
+弱	debole
+安全	sicuro
+危险	pericoloso
+安静	silenzioso
+吵	rumoroso
+热闹	animato
+忙	occupato
+累	stanco
+困	assonnato
+饿	affamato
+渴	assetato
+饱	sazio
+健康	sano
+舒服	comodo
+不舒服	non sentirsi bene
+难受	stare male
+正常	normale
+奇怪	strano
+普通	comune
+特殊	speciale
+正确	corretto
+错	sbagliato
+对	giusto
+不对	sbagliato
+一般	così così
+不错	niente male
+厉害	bravissimo
+完美	perfetto
+清楚	chiaro
+明显	evidente
+认真	serio
+努力	impegnarsi
+勤奋	diligente
+懒	pigro
+诚实	onesto
+友好	gentile
+善良	buono d'animo
+温柔	dolce
+热情	caloroso
+礼貌	educato
+幽默	spiritoso
+勇敢	coraggioso
+自由	libero
+独立	indipendente
+成熟	maturo
+幸运	fortunato
+著名	famoso
+有名	famoso
+流行	di moda
+现代	moderno
+传统	tradizionale
+相同	uguale
+不同	diverso
+合适	adatto
+满意	soddisfatto
+够	abbastanza
+足够	abbastanza
+所有	tutto
+全部	tutto
+整个	intero
+许多	molti
+很多	molti
+不少	parecchi
+开心	felice
+高兴	contento
+快乐	felice
+幸福	felice
+难过	triste
+伤心	triste
+悲伤	triste
+生气	arrabbiato
+愤怒	furioso
+害怕	avere paura
+担心	preoccuparsi
+着急	ansioso
+紧张	nervoso
+焦虑	ansioso
+激动	emozionato
+兴奋	eccitato
+惊讶	sorpreso
+失望	deluso
+后悔	pentirsi
+无奈	rassegnato
+尴尬	imbarazzante
+害羞	timido
+骄傲	orgoglioso
+感动	commosso
+孤独	solo
+寂寞	la solitudine
+烦	scocciato
+轻松	rilassato
+放松	rilassarsi
+冷静	calmo
+自信	sicuro di sé
+好奇	curioso
+感谢	ringraziare
+谢谢	grazie
+不客气	prego
+没关系	non importa
+没事	niente
+对不起	mi dispiace
+抱歉	mi dispiace
+不好意思	scusa
+请问	scusi
+请	per favore
+你好	ciao
+您好	buongiorno
+早上好	buongiorno
+早安	buongiorno
+晚上好	buonasera
+晚安	buonanotte
+再见	arrivederci
+拜拜	ciao ciao
+明天见	a domani
+回头见	a dopo
+欢迎	benvenuto
+恭喜	congratulazioni
+祝	augurare
+生日快乐	buon compleanno
+新年快乐	buon anno
+加油	forza!
+干杯	cin cin!
+好的	va bene
+可以	si può
+行	va bene
+不行	non si può
+不可以	non si può
+没问题	nessun problema
+当然可以	certo
+是的	sì
+对的	giusto
+嗯	sì
+哦	ah
+哈哈	ahah
+哎呀	accidenti
+天哪	oddio
+辛苦了	grazie del lavoro
+好久不见	quanto tempo!
+慢走	stammi bene
+保重	riguardati
+说	dire
+说话	parlare
+讲	raccontare
+告诉	dire a
+问	chiedere
+回答	rispondere
+聊天	chiacchierare
+讨论	discutere
+解释	spiegare
+介绍	presentare
+叫	chiamarsi
+喊	gridare
+听	ascoltare
+听说	ho sentito che
+听见	sentire
+看	guardare
+看见	vedere
+看到	vedere
+看书	leggere
+见	vedere
+见面	incontrarsi
+读	leggere
+写	scrivere
+学	imparare
+学习	studiare
+教	insegnare
+练习	esercitarsi
+复习	ripassare
+预习	preparare la lezione
+记得	ricordare
+记住	ricordarsi
+忘记	dimenticare
+忘了	ho dimenticato
+知道	sapere
+不知道	non lo so
+认识	conoscere
+了解	conoscere bene
+明白	capire
+懂	capire
+理解	comprendere
+觉得	pensare
+认为	ritenere
+以为	credere (a torto)
+相信	credere
+怀疑	dubitare
+想	pensare, volere
+想要	volere
+想到	pensare a
+想起	ricordarsi
+考虑	considerare
+希望	sperare
+愿意	essere disposto
+喜欢	piacere
+爱	amare
+讨厌	odiare
+恨	odiare
+想念	sentire la mancanza
+需要	avere bisogno di
+要	volere
+不要	non volere
+会	sapere fare
+能	potere
+能够	potere
+不能	non potere
+敢	osare
+打算	avere intenzione di
+计划	il piano
+决定	decidere
+选择	scegliere
+同意	essere d'accordo
+反对	essere contrario
+答应	promettere
+拒绝	rifiutare
+接受	accettare
+支持	sostenere
+帮助	aiutare
+帮	aiutare
+帮忙	dare una mano
+鼓励	incoraggiare
+允许	permettere
+禁止	vietare
+去	andare
+来	venire
+走	andare via
+走路	camminare
+跑	correre
+跑步	correre
+跳	saltare
+站	stare in piedi
+坐	sedersi
+躺	sdraiarsi
+回	tornare
+回来	tornare
+回去	tornare indietro
+回家	tornare a casa
+出去	uscire
+出来	uscire
+出门	uscire di casa
+出发	partire
+进	entrare
+进来	entrare
+进去	entrare
+进入	entrare
+上	su
+下	giù
+上去	salire
+下来	scendere
+过来	venire qui
+过去	il passato
+离开	andarsene
+到达	arrivare
+到了	sono arrivato
+经过	passare per
+等	aspettare
+等待	aspettare
+等一下	aspetta un attimo
+停	fermarsi
+停止	smettere
+开始	cominciare
+结束	finire
+继续	continuare
+完成	completare
+做	fare
+干	fare
+做饭	cucinare
+吃	mangiare
+吃饭	mangiare
+喝	bere
+喝水	bere acqua
+喝酒	bere alcolici
+睡	dormire
+睡觉	dormire
+起床	alzarsi
+醒	svegliarsi
+休息	riposare
+洗	lavare
+洗澡	farsi la doccia
+洗手	lavarsi le mani
+刷牙	lavarsi i denti
+穿	indossare
+脱	togliersi
+戴	portare, mettersi
+买	comprare
+卖	vendere
+花钱	spendere
+付钱	pagare
+付款	pagare
+借	prestare
+还钱	restituire i soldi
+送	regalare
+收	ricevere
+收到	ricevere
+拿	prendere
+拿走	portare via
+带	portare
+放	mettere
+找	cercare
+找到	trovare
+丢	perdere
+发现	scoprire
+打开	aprire
+关	chiudere
+关上	chiudere
+开	aprire
+开门	aprire la porta
+用	usare
+使用	usare
+试	provare
+试试	prova
+改	modificare
+改变	cambiare
+变	cambiare
+变成	diventare
+成为	diventare
+换	cambiare
+修	riparare
+修理	riparare
+坏了	è rotto
+弄	fare
+搞	fare
+搬家	traslocare
+住	abitare
+生活	la vita
+工作	il lavoro
+上班	andare al lavoro
+下班	finire di lavorare
+加班	fare gli straordinari
+请假	prendere un permesso
+辞职	dimettersi
+上学	andare a scuola
+上课	avere lezione
+下课	finire la lezione
+放学	uscire da scuola
+毕业	laurearsi
+考试	l'esame
+玩	giocare, divertirsi
+玩游戏	giocare ai videogiochi
+唱歌	cantare
+跳舞	ballare
+画画	disegnare
+拍照	fare una foto
+旅游	viaggiare
+旅行	viaggiare
+运动	fare sport
+锻炼	allenarsi
+健身	andare in palestra
+游泳	nuotare
+爬山	andare in montagna
+购物	fare shopping
+逛街	girare per negozi
+开车	guidare
+骑车	andare in bici
+坐车	prendere l'autobus
+打车	prendere un taxi
+打电话	telefonare
+发消息	mandare un messaggio
+发邮件	mandare un'email
+联系	contattare
+准备	preparare
+安排	organizzare
+参加	partecipare
+举行	tenere, svolgere
+组织	l'organizzazione
+管理	gestire
+检查	controllare
+解决	risolvere
+处理	occuparsi di
+提高	migliorare
+增加	aumentare
+减少	diminuire
+发展	lo sviluppo
+影响	influenzare
+保护	proteggere
+照顾	prendersi cura di
+注意	fare attenzione
+小心	attento!
+努力学习	studiare sodo
+成功	il successo
+失败	il fallimento
+赢	vincere
+输	perdere
+笑	ridere
+哭	piangere
+哭了	ha pianto
+吵架	litigare
+打架	fare a botte
+分手	lasciarsi
+结婚	sposarsi
+离婚	divorziare
+恋爱	l'amore
+出生	nascere
+死	morire
+活着	essere vivo
+生病	ammalarsi
+感冒	il raffreddore
+发烧	avere la febbre
+咳嗽	tossire
+头疼	avere mal di testa
+看病	andare dal medico
+吃药	prendere la medicina
+受伤	ferirsi
+发生	succedere
+出现	apparire
+存在	esistere
+属于	appartenere a
+包括	includere
+表示	esprimere
+证明	dimostrare
+感觉	sentirsi
+感到	sentire
+让	lasciare
+使	fare sì che
+导致	causare
+下雨	piovere
+下雪	nevicare
+刮风	c'è vento
+值得	valere la pena
+来得及	fare in tempo
+来不及	non fare in tempo
+迟到	arrivare in ritardo
+睡着	addormentarsi
+熬夜	fare le ore piccole
+堵车	c'è traffico
+排队	fare la fila
+点菜	ordinare
+预订	prenotare
+预约	prendere appuntamento
+取消	annullare
+推迟	rimandare
+下载	scaricare
+上传	caricare
+安装	installare
+删除	eliminare
+保存	salvare
+发送	inviare
+分享	condividere
+搜索	cercare
+登录	accedere
+注册	registrarsi
+复制	copiare
+翻译	tradurre
+今天	oggi
+明天	domani
+昨天	ieri
+后天	dopodomani
+前天	l'altro ieri
+早上	la mattina
+上午	la mattina
+中午	mezzogiorno
+下午	il pomeriggio
+晚上	la sera
+夜里	di notte
+半夜	nel cuore della notte
+今晚	stasera
+昨晚	ieri sera
+明早	domattina
+现在	adesso
+以前	prima
+以后	in futuro
+之前	prima
+之后	dopo
+将来	in futuro
+未来	il futuro
+最近	ultimamente
+当时	allora
+时间	il tempo
+时候	il momento
+年	l'anno
+月	il mese
+日	il giorno
+天	il giorno
+周	la settimana
+星期	la settimana
+小时	l'ora
+分钟	il minuto
+秒	il secondo
+今年	quest'anno
+去年	l'anno scorso
+明年	l'anno prossimo
+这周	questa settimana
+上周	la settimana scorsa
+下周	la settimana prossima
+这个月	questo mese
+上个月	il mese scorso
+下个月	il mese prossimo
+周末	il fine settimana
+假期	le vacanze
+放假	essere in vacanza
+星期一	lunedì
+星期二	martedì
+星期三	mercoledì
+星期四	giovedì
+星期五	venerdì
+星期六	sabato
+星期天	domenica
+星期日	domenica
+周一	lunedì
+周二	martedì
+周三	mercoledì
+周四	giovedì
+周五	venerdì
+周六	sabato
+周日	domenica
+一月	gennaio
+二月	febbraio
+三月	marzo
+四月	aprile
+五月	maggio
+六月	giugno
+七月	luglio
+八月	agosto
+九月	settembre
+十月	ottobre
+十一月	novembre
+十二月	dicembre
+春天	la primavera
+夏天	l'estate
+秋天	l'autunno
+冬天	l'inverno
+春节	il Capodanno cinese
+圣诞节	il Natale
+新年	l'anno nuovo
+生日	il compleanno
+节日	la festa
+一	uno
+二	due
+两	due
+三	tre
+四	quattro
+五	cinque
+六	sei
+七	sette
+八	otto
+九	nove
+十	dieci
+百	cento
+千	mille
+万	diecimila
+零	zero
+一个	uno
+两个	due
+三个	tre
+第一	primo
+第二	secondo
+第三	terzo
+第一次	la prima volta
+一次	una volta
+一半	la metà
+半	mezzo
+数字	il numero
+人	la persona
+男人	l'uomo
+女人	la donna
+男	maschio
+女	femmina
+孩子	il bambino
+小孩	il bambino
+男孩	il ragazzo
+女孩	la ragazza
+婴儿	il neonato
+老人	l'anziano
+年轻人	il giovane
+先生	il signore
+女士	la signora
+小姐	la signorina
+爸爸	il papà
+妈妈	la mamma
+父亲	il padre
+母亲	la madre
+父母	i genitori
+哥哥	il fratello maggiore
+弟弟	il fratello minore
+姐姐	la sorella maggiore
+妹妹	la sorella minore
+兄弟	il fratello
+姐妹	le sorelle
+爷爷	il nonno
+奶奶	la nonna
+外公	il nonno materno
+外婆	la nonna materna
+儿子	il figlio
+女儿	la figlia
+丈夫	il marito
+老公	il marito
+妻子	la moglie
+老婆	la moglie
+男朋友	il fidanzato
+女朋友	la fidanzata
+朋友	l'amico
+同学	il compagno di classe
+同事	il collega
+邻居	il vicino di casa
+亲戚	il parente
+叔叔	lo zio
+阿姨	la zia
+家人	i familiari
+家庭	la famiglia
+家	la casa
+名字	il nome
+老师	l'insegnante
+学生	lo studente
+大学生	lo studente universitario
+老板	il capo
+经理	il direttore
+员工	il dipendente
+客户	il cliente
+医生	il medico
+护士	l'infermiera
+警察	la polizia
+律师	l'avvocato
+司机	l'autista
+服务员	il cameriere
+厨师	il cuoco
+工程师	l'ingegnere
+程序员	il programmatore
+记者	il giornalista
+作家	lo scrittore
+艺术家	l'artista
+歌手	il cantante
+演员	l'attore
+设计师	il designer
+科学家	lo scienziato
+农民	il contadino
+工人	l'operaio
+教授	il professore
+校长	il preside
+总统	il presidente
+外国人	lo straniero
+陌生人	lo sconosciuto
+客人	l'ospite
+头	la testa
+头发	i capelli
+脸	il viso
+眼睛	l'occhio
+鼻子	il naso
+嘴	la bocca
+耳朵	l'orecchio
+牙齿	il dente
+舌头	la lingua
+脖子	il collo
+肩膀	la spalla
+手	la mano
+手指	il dito
+胳膊	il braccio
+腿	la gamba
+脚	il piede
+膝盖	il ginocchio
+背	la schiena
+肚子	la pancia
+胃	lo stomaco
+心	il cuore
+心脏	il cuore
+血	il sangue
+皮肤	la pelle
+身体	il corpo
+骨头	l'osso
+大脑	il cervello
+水	l'acqua
+饭	il pasto
+米饭	il riso
+面条	gli spaghetti
+面	la pasta
+意大利面	la pasta
+披萨	la pizza
+面包	il pane
+蛋糕	la torta
+饼干	il biscotto
+巧克力	il cioccolato
+糖	lo zucchero
+盐	il sale
+油	l'olio
+橄榄油	l'olio d'oliva
+醋	l'aceto
+酱油	la salsa di soia
+鸡蛋	l'uovo
+肉	la carne
+牛肉	il manzo
+猪肉	il maiale
+鸡肉	il pollo
+鱼	il pesce
+虾	il gambero
+海鲜	i frutti di mare
+火腿	il prosciutto
+香肠	la salsiccia
+奶酪	il formaggio
+黄油	il burro
+牛奶	il latte
+酸奶	lo yogurt
+冰淇淋	il gelato
+咖啡	il caffè
+茶	il tè
+果汁	il succo di frutta
+啤酒	la birra
+红酒	il vino rosso
+葡萄酒	il vino
+酒	l'alcolico
+饮料	la bibita
+水果	la frutta
+苹果	la mela
+香蕉	la banana
+橙子	l'arancia
+橘子	il mandarino
+柠檬	il limone
+葡萄	l'uva
+草莓	la fragola
+西瓜	l'anguria
+桃子	la pesca
+梨	la pera
+樱桃	la ciliegia
+菠萝	l'ananas
+芒果	il mango
+蔬菜	la verdura
+西红柿	il pomodoro
+番茄	il pomodoro
+土豆	la patata
+胡萝卜	la carota
+洋葱	la cipolla
+大蒜	l'aglio
+黄瓜	il cetriolo
+茄子	la melanzana
+白菜	il cavolo cinese
+生菜	la lattuga
+菠菜	gli spinaci
+蘑菇	il fungo
+豆腐	il tofu
+豆子	il fagiolo
+沙拉	l'insalata
+汤	la zuppa
+饺子	i ravioli
+火锅	la pentola cinese
+早饭	la colazione
+早餐	la colazione
+午饭	il pranzo
+午餐	il pranzo
+晚饭	la cena
+晚餐	la cena
+外卖	il cibo d'asporto
+零食	lo spuntino
+菜	il piatto
+菜单	il menù
+账单	il conto
+买单	pagare il conto
+味道	il sapore
+好吃	buono
+难吃	cattivo
+甜	dolce
+咸	salato
+酸	acido
+苦	amaro
+辣	piccante
+食物	il cibo
+房子	la casa
+房间	la stanza
+公寓	l'appartamento
+卧室	la camera da letto
+客厅	il soggiorno
+厨房	la cucina
+浴室	il bagno
+厕所	il bagno
+洗手间	il bagno
+卫生间	il bagno
+阳台	il balcone
+花园	il giardino
+门	la porta
+窗户	la finestra
+窗	la finestra
+墙	il muro
+地板	il pavimento
+楼梯	le scale
+电梯	l'ascensore
+钥匙	la chiave
+桌子	il tavolo
+椅子	la sedia
+沙发	il divano
+床	il letto
+灯	la luce
+镜子	lo specchio
+冰箱	il frigorifero
+洗衣机	la lavatrice
+空调	il condizionatore
+电视	la televisione
+杯子	il bicchiere
+盘子	il piatto
+碗	la ciotola
+刀	il coltello
+叉子	la forchetta
+勺子	il cucchiaio
+筷子	le bacchette
+瓶子	la bottiglia
+锅	la pentola
+毛巾	l'asciugamano
+肥皂	il sapone
+牙刷	lo spazzolino
+垃圾	la spazzatura
+垃圾桶	il cestino
+盒子	la scatola
+袋子	il sacchetto
+东西	la cosa
+礼物	il regalo
+伞	l'ombrello
+雨伞	l'ombrello
+包	la borsa
+书包	lo zaino
+行李	il bagaglio
+行李箱	la valigia
+钱包	il portafoglio
+钱	i soldi
+现金	i contanti
+信用卡	la carta di credito
+银行	la banca
+价格	il prezzo
+工资	lo stipendio
+手表	l'orologio
+眼镜	gli occhiali
+衣服	i vestiti
+裤子	i pantaloni
+裙子	la gonna
+衬衫	la camicia
+外套	la giacca
+大衣	il cappotto
+毛衣	il maglione
+鞋	le scarpe
+鞋子	le scarpe
+袜子	i calzini
+帽子	il cappello
+手套	i guanti
+围巾	la sciarpa
+手机	il cellulare
+电话	il telefono
+电脑	il computer
+笔记本电脑	il portatile
+键盘	la tastiera
+鼠标	il mouse
+屏幕	lo schermo
+打印机	la stampante
+耳机	le cuffie
+相机	la macchina fotografica
+照片	la foto
+图片	l'immagine
+视频	il video
+音乐	la musica
+歌	la canzone
+电影	il film
+游戏	il gioco
+网络	la rete
+互联网	Internet
+网站	il sito web
+网页	la pagina web
+软件	il software
+程序	il programma
+代码	il codice
+文件	il file
+文件夹	la cartella
+密码	la password
+账号	l'account
+邮件	l'email
+邮箱	la casella di posta
+消息	il messaggio
+信息	l'informazione
+微信	WeChat
+群	il gruppo
+链接	il link
+按钮	il pulsante
+窗口	la finestra
+输入法	la tastiera cinese
+快捷键	la scorciatoia
+版本	la versione
+更新	l'aggiornamento
+数据	i dati
+人工智能	l'intelligenza artificiale
+机器人	il robot
+模型	il modello
+充电器	il caricabatterie
+电池	la batteria
+充电	ricaricare
+电	l'elettricità
+信号	il segnale
+学校	la scuola
+大学	l'università
+中学	la scuola media
+高中	il liceo
+小学	la scuola elementare
+教室	l'aula
+图书馆	la biblioteca
+书	il libro
+书店	la libreria
+词典	il dizionario
+本子	il quaderno
+笔记	gli appunti
+笔	la penna
+铅笔	la matita
+纸	la carta
+作业	i compiti
+课	la lezione
+课程	il corso
+成绩	il voto
+问题	il problema
+答案	la risposta
+例子	l'esempio
+题	l'esercizio
+专业	la specializzazione
+论文	la tesi
+研究	la ricerca
+实验	l'esperimento
+知识	la conoscenza
+语言	la lingua
+外语	la lingua straniera
+单词	la parola
+词	la parola
+句子	la frase
+语法	la grammatica
+发音	la pronuncia
+意思	il significato
+中文	il cinese
+汉语	il cinese
+英语	l'inglese
+意大利语	l'italiano
+法语	il francese
+德语	il tedesco
+西班牙语	lo spagnolo
+日语	il giapponese
+字	il carattere
+故事	la storia
+小说	il romanzo
+诗	la poesia
+文章	l'articolo
+新闻	la notizia
+报纸	il giornale
+杂志	la rivista
+历史	la storia
+数学	la matematica
+科学	la scienza
+艺术	l'arte
+文化	la cultura
+政治	la politica
+经济	l'economia
+法律	la legge
+社会	la società
+国家	il paese
+政府	il governo
+世界	il mondo
+战争	la guerra
+和平	la pace
+宗教	la religione
+教育	l'istruzione
+技术	la tecnologia
+工业	l'industria
+农业	l'agricoltura
+公司	l'azienda
+办公室	l'ufficio
+会议	la riunione
+开会	fare una riunione
+项目	il progetto
+任务	il compito
+报告	la relazione
+合同	il contratto
+简历	il curriculum
+面试	il colloquio
+同意书	il consenso
+机会	l'opportunità
+经验	l'esperienza
+能力	la capacità
+目标	l'obiettivo
+结果	il risultato
+原因	la causa
+方法	il metodo
+办法	il modo
+方式	il modo
+情况	la situazione
+条件	la condizione
+关系	la relazione
+部分	la parte
+方面	l'aspetto
+区别	la differenza
+变化	il cambiamento
+错误	l'errore
+压力	lo stress
+质量	la qualità
+数量	la quantità
+水平	il livello
+标准	lo standard
+市场	il mercato
+客服	l'assistenza clienti
+订单	l'ordine
+商品	la merce
+产品	il prodotto
+快递	il pacco
+广告	la pubblicità
+品牌	la marca
+工厂	la fabbrica
+机器	la macchina
+工具	l'attrezzo
+材料	il materiale
+设计	il progetto
+想法	l'idea
+主意	l'idea
+意见	l'opinione
+建议	il consiglio
+决定了	ho deciso
+梦	il sogno
+梦想	il sogno
+秘密	il segreto
+真相	la verità
+事情	la faccenda
+事	la cosa
+爱好	l'hobby
+兴趣	l'interesse
+习惯	l'abitudine
+性格	il carattere
+心情	l'umore
+感情	il sentimento
+爱情	l'amore
+友谊	l'amicizia
+生命	la vita
+死亡	la morte
+声音	il suono
+颜色	il colore
+红色	rosso
+蓝色	blu
+绿色	verde
+黄色	giallo
+黑色	nero
+白色	bianco
+灰色	grigio
+粉色	rosa
+紫色	viola
+橙色	arancione
+棕色	marrone
+形状	la forma
+大小	la dimensione
+重量	il peso
+温度	la temperatura
+城市	la città
+村子	il villaggio
+街	la strada
+街道	la via
+路	la strada
+广场	la piazza
+桥	il ponte
+公园	il parco
+商店	il negozio
+超市	il supermercato
+商场	il centro commerciale
+市中心	il centro
+餐厅	il ristorante
+饭店	il ristorante
+咖啡馆	il bar
+酒吧	il pub
+酒店	l'albergo
+宾馆	l'albergo
+医院	l'ospedale
+药店	la farmacia
+药	la medicina
+邮局	l'ufficio postale
+警察局	la questura
+教堂	la chiesa
+博物馆	il museo
+电影院	il cinema
+剧院	il teatro
+机场	l'aeroporto
+火车站	la stazione
+车站	la fermata
+地铁站	la stazione della metro
+港口	il porto
+车	la macchina
+汽车	la macchina
+公交车	l'autobus
+公共汽车	l'autobus
+出租车	il taxi
+地铁	la metropolitana
+火车	il treno
+飞机	l'aereo
+船	la nave
+自行车	la bicicletta
+摩托车	la moto
+票	il biglietto
+机票	il biglietto aereo
+护照	il passaporto
+签证	il visto
+居留	il permesso di soggiorno
+地图	la mappa
+地址	l'indirizzo
+地方	il posto
+位置	la posizione
+方向	la direzione
+左边	a sinistra
+右边	a destra
+前面	davanti
+后面	dietro
+上面	sopra
+下面	sotto
+里面	dentro
+外面	fuori
+中间	in mezzo
+旁边	accanto
+附近	nei dintorni
+对面	di fronte
+东	l'est
+西	l'ovest
+南	il sud
+北	il nord
+中国	la Cina
+意大利	l'Italia
+美国	gli Stati Uniti
+英国	il Regno Unito
+法国	la Francia
+德国	la Germania
+西班牙	la Spagna
+葡萄牙	il Portogallo
+日本	il Giappone
+韩国	la Corea del Sud
+俄罗斯	la Russia
+印度	l'India
+瑞士	la Svizzera
+希腊	la Grecia
+欧洲	l'Europa
+亚洲	l'Asia
+非洲	l'Africa
+北京	Pechino
+上海	Shanghai
+罗马	Roma
+米兰	Milano
+威尼斯	Venezia
+佛罗伦萨	Firenze
+那不勒斯	Napoli
+都灵	Torino
+巴黎	Parigi
+伦敦	Londra
+中国人	il cinese
+意大利人	l'italiano
+天气	il tempo
+太阳	il sole
+月亮	la luna
+星星	la stella
+天空	il cielo
+云	la nuvola
+雨	la pioggia
+雪	la neve
+风	il vento
+雾	la nebbia
+晴天	il tempo sereno
+阴天	il tempo nuvoloso
+海	il mare
+大海	il mare
+海边	la spiaggia
+沙滩	la spiaggia
+河	il fiume
+湖	il lago
+山	la montagna
+岛	l'isola
+森林	il bosco
+树	l'albero
+花	il fiore
+草	l'erba
+叶子	la foglia
+石头	la pietra
+火	il fuoco
+空气	l'aria
+自然	la natura
+环境	l'ambiente
+地球	la Terra
+动物	l'animale
+狗	il cane
+猫	il gatto
+鸟	l'uccello
+马	il cavallo
+牛	la mucca
+猪	il maiale
+羊	la pecora
+鸡	la gallina
+兔子	il coniglio
+老鼠	il topo
+熊猫	il panda
+狮子	il leone
+老虎	la tigre
+大象	l'elefante
+猴子	la scimmia
+蛇	il serpente
+蝴蝶	la farfalla
+蜜蜂	l'ape
+蚊子	la zanzara
+足球	il calcio
+篮球	la pallacanestro
+网球	il tennis
+比赛	la partita
+球	la palla
+冠军	il campione
+派对	la festa
+钢琴	il pianoforte
+吉他	la chitarra
+自己做	fare da sé
+没意思	che noia
+太好了	che bello!
+真棒	bravissimo!
+怎么了	che succede?
+什么意思	che cosa vuol dire?
+我爱你	ti amo
+我知道	lo so
+我也是	anch'io
+好吧	va bene
+算了	lascia stare
+快点	sbrigati
+当心	attenzione
+救命	aiuto!
+没时间	non ho tempo
+有空	essere libero
+多少钱	quanto costa?
+在家	a casa
+一个人	da solo
+回复	rispondere
+说明	la spiegazione
+功能	la funzione
+设置	le impostazioni
+优化	ottimizzare
+测试	il test
+内容	il contenuto
+标题	il titolo
+时代	l'epoca
+过程	il processo
+系统	il sistema
+服务	il servizio
+活动	l'attività
+作用	l'effetto
+效果	l'effetto
+力量	la forza
+权利	il diritto
+责任	la responsabilità
+义务	il dovere
+价值	il valore
+特点	la caratteristica
+优点	il pregio
+缺点	il difetto
+好处	il vantaggio
+坏处	lo svantaggio
+债券	l'obbligazione
+股票	l'azione
+投资	l'investimento
+贷款	il prestito
+税	la tassa
+保险	l'assicurazione
+房租	l'affitto
+租	affittare
+房东	il padrone di casa
+招标	la gara d'appalto
+帖子	il post
+评论	il commento
+论坛	il forum
+罢工	lo sciopero
+优惠	l'offerta
+打折	lo sconto
+折扣	lo sconto
+退款	il rimborso
+退货	restituire la merce
+疲惫	esausto
+失眠	l'insonnia
+充电宝	il power bank
+证据	la prova
+很好	molto bene
+超级	super
+开户	aprire un conto
+转账	fare un bonifico
+水费	la bolletta dell'acqua
+电费	la bolletta della luce
+水电费	le bollette
+账单日	la scadenza
+合租	condividere l'appartamento
+室友	il coinquilino
+中介	l'agenzia
+押金	la caparra
+搬走	trasferirsi
+签字	firmare
+签名	la firma
+身份证	la carta d'identità
+税号	il codice fiscale
+医保	la tessera sanitaria
+家庭医生	il medico di base
+急诊	il pronto soccorso
+处方	la ricetta medica
+月台	il binario
+站台	il binario
+晚点	in ritardo
+延误	il ritardo
+单程	solo andata
+往返	andata e ritorno
+罚款	la multa
+停车	parcheggiare
+停车场	il parcheggio
+加油站	il distributore
+高速公路	l'autostrada
+红绿灯	il semaforo
+路口	l'incrocio
+左转	girare a sinistra
+右转	girare a destra
+直走	andare dritto
+市场部	il reparto marketing
+实习	il tirocinio
+实习生	il tirocinante
+奖学金	la borsa di studio
+学费	le tasse universitarie
+宿舍	la residenza studentesca
+食堂	la mensa
+教材	il libro di testo
+幻灯片	la diapositiva
+演讲	il discorso
+小组	il gruppo
+截止日期	la scadenza
+导师	il relatore
+毕业论文	la tesi di laurea
+收据	lo scontrino
+排骨	le costolette
+炒饭	il riso saltato
+早点	prima
+晚点儿	più tardi
+好累	che stanchezza
+好热	che caldo
+好冷	che freddo
+笑死	muoio dal ridere
+无语	senza parole
+加我	aggiungimi
+稍等	un attimo
+收到了	ricevuto
+辛苦	faticoso
+靠谱	affidabile
+离谱	assurdo
+划算	conveniente
+浪费	sprecare
+坚持	perseverare
+放弃	rinunciare
+羡慕	invidiare
+抱怨	lamentarsi
+鼓掌	applaudire
+拥抱	abbracciare
+亲	baciare
+想家	avere nostalgia di casa

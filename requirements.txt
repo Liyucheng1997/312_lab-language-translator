@@ -1,3 +1,8 @@
-requests
-pystray
-pillow
+requests>=2.31
+pystray>=0.19
+Pillow>=10.0
+pywebview>=5.0
+edge-tts>=7.0
+# 仅打包/生成词库时需要
+pyinstaller>=6.0
+opencc-python-reimplemented

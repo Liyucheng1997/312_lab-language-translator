@@ -1,0 +1,7 @@
+# 语言学习输入法:在雾凇拼音上加学习层
+patch:
+  schema/name: 语言学习输入法
+  "engine/processors/@before 0": lua_processor@*langime_processor
+  "engine/filters/+":
+    - lua_filter@*langime_filter
+  "switches/@3/reset": 0        # 候选里不混入表情,留出位置看外语

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>语言学习输入法</title>
+<link rel="stylesheet" href="tokens.css">
+<style>
+body { display: flex; font-size: 14px; }
+nav { width: 168px; padding: 24px 12px; display: flex; flex-direction: column; gap: 4px; flex-shrink: 0; }
+nav button { text-align: left; border: 0; background: none; padding: 10px 14px; border-radius: 12px; font-weight: 500; color: var(--text-2); }
+nav button:hover { background: var(--hover); }
+nav button.on { background: var(--primary-soft); color: var(--primary); }
+main { flex: 1; min-width: 0; padding: 24px 28px 0 8px; display: flex; flex-direction: column; }
+h1 { font-size: 24px; font-weight: 600; letter-spacing: -.02em; margin: 0; }
+header { display: flex; align-items: center; gap: 10px; margin-bottom: 16px; min-height: 36px; flex-wrap: wrap; }
+header .grow { flex: 1; }
+section { display: none; flex-direction: column; min-height: 0; flex: 1; }
+section.on { display: flex; }
+.list { overflow: auto; flex: 1; padding: 2px 6px 24px 2px; }
+.card { background: var(--panel); border-radius: 20px; box-shadow: var(--shadow-card); }
+.row { display: flex; gap: 14px; align-items: center; padding: 14px 20px; margin-bottom: 10px; }
+.row .t { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.row .tr { font-size: 17px; font-weight: 600; letter-spacing: -.01em; user-select: text; }
+.row .zh { color: var(--text-2); margin-top: 3px; user-select: text; }
+.hide .tr { filter: blur(7px); transition: filter .15s; cursor: pointer; }
+.hide .row.open .tr { filter: none; }
+.empty { color: var(--text-2); padding: 40px 24px; text-align: center; line-height: 1.8; }
+#words .list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; align-content: start; }
+#words .row { margin: 0; padding: 12px 12px 12px 18px; }
+#words .empty { grid-column: 1 / -1; }
+.group { padding: 4px 22px; margin-bottom: 14px; }
+.opt { display: flex; align-items: center; gap: 16px; padding: 15px 0; border-top: 1px solid var(--line); }
+.opt:first-child { border: 0; }
+.opt > div:first-child { flex: 1; }
+.opt small { display: block; color: var(--text-2); margin-top: 3px; line-height: 1.5; font-size: 12.5px; }
+.sw { appearance: none; width: 46px; height: 28px; border-radius: 99px; background: var(--fill-hover); position: relative; cursor: pointer; transition: background .2s; flex-shrink: 0; margin: 0; }
+.sw::after { content: ""; position: absolute; width: 24px; height: 24px; border-radius: 50%; background: #fff; top: 2px; left: 2px; transition: transform .25s var(--spring); box-shadow: 0 1px 3px rgba(0,0,0,.2); }
+.sw:checked { background: var(--primary); }
+.sw:checked::after { transform: translateX(18px); }
+.sw:focus-visible, button:focus-visible { outline: 3px solid rgba(0,113,227,.4); outline-offset: 2px; }
+.keys { display: flex; gap: 8px; align-items: center; }
+.btn { height: 34px; }
+@media (max-width: 620px) { nav { width: 104px; padding: 20px 6px; } main { padding-right: 14px; } }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+</head>
+<body>
+<nav>
+  <button data-p="sents" class="on">打过的句子</button>
+  <button data-p="words">常用词</button>
+  <button data-p="settings">设置</button>
+</nav>
+<main>
+  <section id="sents" class="on">
+    <header><h1>打过的句子</h1><span class="grow"></span>
+      <input class="input" id="q1" placeholder="搜索" style="width:150px">
+      <button class="btn" data-hide="sents">遮住外语</button>
+      <button class="btn" id="clear">清空</button></header>
+    <div class="list"></div>
+  </section>
+  <section id="words">
+    <header><h1>常用词</h1><span class="grow"></span>
+      <input class="input" id="q2" placeholder="搜索" style="width:150px">
+      <button class="btn" data-hide="words">遮住外语</button></header>
+    <div class="list"></div>
+  </section>
+  <section id="settings">
+    <header><h1>设置</h1></header>
+    <div class="list">
+      <div class="card group">
+        <div class="opt"><div>正在学的语言</div><select class="input" id="target_lang"></select></div>
+        <div class="opt"><div>候选词旁标外语<small>来自本地词库，不联网</small></div><input type="checkbox" class="sw" id="gloss"></div>
+        <div class="opt"><div>学习卡片<small>打字时显示整句外语。你打的中文句子会发给在线翻译（Google、MyMemory 或你填的 DeepL）</small></div><input type="checkbox" class="sw" id="live_card"></div>
+        <div class="opt"><div>DeepL 密钥（可选）<small>公共翻译接口偶尔会限流。去 deepl.com 申请免费版 API 密钥填在这里，会更快更稳</small></div><input class="input" id="deepl_key" type="password" autocomplete="off" style="width:240px"></div>
+        <div class="opt"><div>打完一句自动朗读<small>以句号、问号、感叹号结尾时读出来</small></div><input type="checkbox" class="sw" id="auto_speak"></div>
+      </div>
+      <div class="card group">
+        <div class="opt"><div>卡片停留时间</div><select class="input" id="card_seconds"><option value="3">3 秒</option><option value="6">6 秒</option><option value="10">10 秒</option><option value="20">20 秒</option></select></div>
+        <div class="opt"><div>卡片位置<small id="posinfo"></small></div><button class="btn" id="follow">恢复跟随</button></div>
+        <div class="opt"><div>选中文字查词的快捷键<small>字母和数字键要搭配 Ctrl 或 Alt</small></div>
+          <div class="keys"><label><input type="checkbox" id="k_ctrl"> Ctrl</label><label><input type="checkbox" id="k_alt"> Alt</label><label><input type="checkbox" id="k_shift"> Shift</label><select class="input" id="k_key"></select></div></div>
+      </div>
+      <div class="card group">
+        <div class="opt"><div>这些程序里不翻译<small>写程序文件名，用逗号隔开，例如 KeePass.exe, WINWORD.EXE</small></div><input class="input" id="skip_apps" style="width:240px"></div>
+      </div>
+    </div>
+  </section>
+</main>
+<script>
+const $ = (s, r = document) => r.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+let cfg = {};
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+
+function rows(id, data, empty) {
+  const box = $(`#${id} .list`); box.replaceChildren();
+  if (!data.length) { box.append(el('div', 'empty', empty)); return; }
+  for (const [zh, tr] of data) {
+    const r = el('div', 'card row'), t = el('div', 't');
+    t.append(el('div', 'tr', tr), el('div', 'zh', zh));
+    t.onclick = () => r.classList.toggle('open');
+    const b = el('button', 'btn btn-sm', '朗读');
+    b.onclick = () => pywebview.api.speak(tr);
+    r.append(t, b);
+    if (id === 'words') { t.title = '双击修改译法'; t.ondblclick = () => edit(zh, t.firstChild); }
+    box.append(r);
+  }
+}
+function edit(zh, node) {
+  const i = el('input', 'input'); i.value = node.textContent; i.style.width = '100%';
+  node.replaceWith(i); i.focus();
+  let done = false;
+  const end = async ok => { if (done) return; done = true; if (ok && i.value.trim()) await pywebview.api.fix(zh, i.value.trim()); load('words'); };
+  i.onkeydown = e => { if (e.key === 'Enter') end(true); if (e.key === 'Escape') end(false); };
+  i.onblur = () => end(true);
+}
+async function load(id) {
+  if (id === 'sents') rows(id, await pywebview.api.sentences($('#q1').value),
+    '这里会列出你打过的句子。用输入法打一句中文试试。');
+  if (id === 'words') rows(id, await pywebview.api.words($('#q2').value),
+    '你常打的词会排在这里。双击可以改成自己喜欢的译法。');
+}
+async function settings() {
+  const s = await pywebview.api.settings(); cfg = s.cfg;
+  document.documentElement.dataset.theme = s.dark ? 'dark' : 'light';
+  $('#target_lang').replaceChildren(...s.langs.map(([c, n]) => new Option(n, c)));
+  $('#k_key').replaceChildren(...s.keys.map(k => new Option(k, k)));
+  for (const k of ['gloss', 'live_card', 'auto_speak']) $('#' + k).checked = cfg[k];
+  $('#target_lang').value = cfg.target_lang; $('#card_seconds').value = cfg.card_seconds;
+  $('#deepl_key').value = cfg.deepl_key; $('#skip_apps').value = cfg.skip_apps.join(', ');
+  for (const k of ['ctrl', 'alt', 'shift']) $('#k_' + k).checked = cfg.hotkey[k];
+  $('#k_key').value = cfg.hotkey.key; pos();
+}
+function pos() {
+  $('#posinfo').textContent = cfg.card_pos ? '固定在你拖到的地方' : '跟随候选框；拖动卡片就会固定在那里';
+  $('#follow').style.display = cfg.card_pos ? '' : 'none';
+}
+const save = async patch => { Object.assign(cfg, patch); await pywebview.api.save(patch); };
+for (const k of ['gloss', 'live_card', 'auto_speak']) $('#' + k).onchange = e => save({ [k]: e.target.checked });
+$('#target_lang').onchange = async e => { await save({ target_lang: e.target.value }); };
+$('#card_seconds').onchange = e => save({ card_seconds: +e.target.value });
+$('#skip_apps').onchange = e => save({ skip_apps: e.target.value.split(/[,，]/).map(s => s.trim()).filter(Boolean) });
+$('#deepl_key').onchange = e => save({ deepl_key: e.target.value.trim() });
+$('#follow').onclick = () => { save({ card_pos: null }); pos(); };
+for (const k of ['ctrl', 'alt', 'shift', 'key']) $('#k_' + k).onchange = () => {
+  const h = { ctrl: $('#k_ctrl').checked, alt: $('#k_alt').checked, shift: $('#k_shift').checked, key: $('#k_key').value };
+  if (!/^F\d+$/.test(h.key) && !h.ctrl && !h.alt) { h.ctrl = true; $('#k_ctrl').checked = true; }
+  save({ hotkey: h });
+};
+$$('nav button').forEach(b => b.onclick = () => {
+  $$('nav button, section').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); $('#' + b.dataset.p).classList.add('on'); load(b.dataset.p);
+});
+$$('[data-hide]').forEach(b => b.onclick = () => {
+  const on = $('#' + b.dataset.hide).classList.toggle('hide');
+  b.textContent = on ? '显示外语' : '遮住外语';
+  $$('.row.open').forEach(r => r.classList.remove('open'));
+});
+$('#q1').oninput = () => load('sents'); $('#q2').oninput = () => load('words');
+$('#clear').onclick = async e => {
+  const b = e.target;
+  if (b.dataset.sure) { await pywebview.api.clear(); load('sents'); delete b.dataset.sure; b.textContent = '清空'; b.style.color = ''; }
+  else { b.dataset.sure = 1; b.textContent = '确定清空？'; b.style.color = 'var(--danger)'; setTimeout(() => { delete b.dataset.sure; b.textContent = '清空'; b.style.color = ''; }, 4000); }
+};
+async function start() { await settings(); load('sents'); }
+window.pywebview?.api ? start() : addEventListener('pywebviewready', start);
+addEventListener('focus', () => { const p = $('nav .on').dataset.p; if (window.pywebview?.api && p !== 'settings' && !$('.list .input')) load(p); });
+</script>
+</body>
+</html>
